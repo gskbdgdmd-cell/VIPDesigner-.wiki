@@ -1,4 +1,4 @@
-Welcome to the VIPDesigner- wiki!Rank,Member_ID,In_Game_Name,Free_Fire_UID,Role,Glory,Weekly_Glory,Dog_Tags,Tier,Status,Joined_Date,Contact
+url[text]Welcome to the VIPDesigner- wiki!Rank,Member_ID,In_Game_Name,Free_Fire_UID,Role,Glory,Weekly_Glory,Dog_Tags,Tier,Status,Joined_Date,Contact
 1,"VIP-FAHIM-0001","VIP・FAHIM亗","2109841029",Leader,38950,4200,124,Grandmaster,Active,2023-01-15,"+8801700-VIP-FAHIM / Discord: FahimBoss#0001"
 2,"VIP-FAHIM-0002","亗_SHADOW_VIP亗","2498102941",Co-Leader,29840,3650,98,Grandmaster,Active,2023-02-10,"Discord: ShadowVIP#7781"
 3,"VIP-FAHIM-0003","VIP・THUNDER⚡","2784910283",Co-Leader,27120,3100,86,Grandmaster,Active,2023-03-01,"WhatsApp: +8801822-998877"
